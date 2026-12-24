@@ -8,8 +8,9 @@
 
 .container {
   width: 100%;
-  max-width: 360px;
+  max-width: 480px;
   padding-inline: 16px;
+  gap: 24px;
   display: flex;
   align-items: flex-start;
   flex-direction: column;
@@ -35,6 +36,12 @@
 }
 
 .descricao_topo {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--cinza);
+}
+
+.descricao_sobre {
   font-size: 16px;
   line-height: 1.5;
   color: var(--cinza);
