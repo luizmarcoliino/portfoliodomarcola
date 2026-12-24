@@ -1,0 +1,18 @@
+@import "./index.css";
+@import "./reset.css";
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../font/dm-sans-400.woff2"), format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../font/dm-sans-500.woff2"), format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
