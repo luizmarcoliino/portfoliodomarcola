@@ -7,3 +7,11 @@
 body {
   font-family: "DM Sans", system-ui, sans-serif;
 }
+
+:root {
+  --preto: oklch(18% 0 0);
+  --cinza-escuro: oklch(35% 0 0);
+  --cinza: oklch(52% 0 0);
+  --cinza-claro: oklch(90% 0 0);
+  --claro: oklch(98% 0 0);
+}
