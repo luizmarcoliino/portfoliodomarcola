@@ -64,6 +64,7 @@
   display: flex;
   align-items: flex-start;
   gap: 16px;
+  text-decoration: none;
 }
 
 .imagem_projetos {
@@ -85,7 +86,6 @@
   font-weight: 500;
   line-height: 1.2;
   color: var(--cinza-escuro);
-  text-decoration: none;
 }
 
 .descricao_projetos {
@@ -134,6 +134,7 @@
 .lista_ferramentas {
   display: flex;
   align-items: flex-start;
+  text-decoration: none;
   gap: 16px;
 }
 
@@ -156,7 +157,6 @@
   font-weight: 500;
   line-height: 1.2;
   color: var(--cinza-escuro);
-  text-decoration: none;
 }
 
 .descricao_ferramentas {
