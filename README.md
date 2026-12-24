@@ -4,8 +4,6 @@ Tenha uma visão sobre quem eu sou, o que eu faço e o que estou fazendo por aqu
 
 **Acesse:** [luizmarcolino.cc](https://luizmarcolino.cc)
 
-<img src="./assets/images/preview.png" width="580" alt="Página inicial do site">
-
 ## Tecnologias
 
 <picture>
