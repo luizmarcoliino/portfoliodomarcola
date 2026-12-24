@@ -46,3 +46,47 @@
   line-height: 1.5;
   color: var(--cinza);
 }
+
+.projetos {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.titulo_projetos {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--preto);
+}
+
+.lista_projetos {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.imagem_projetos {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 4px solid var(--cinza-border);
+}
+
+.textos_lista_projetos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.titulo_lista_projetos {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--cinza-escuro);
+  text-decoration: none;
+}
+
+.descricao_projetos {
+  font-size: 16px;
+  color: var(--cinza);
+}

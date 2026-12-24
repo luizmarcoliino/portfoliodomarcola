@@ -14,5 +14,6 @@ body {
   --cinza-escuro: oklch(35% 0 0);
   --cinza: oklch(52% 0 0);
   --cinza-claro: oklch(90% 0 0);
+  --cinza-border: oklch(95.514% 0.00011 271.152);
   --claro: oklch(98% 0 0);
 }
