@@ -82,11 +82,38 @@
 .titulo_lista_projetos {
   font-size: 16px;
   font-weight: 500;
+  line-height: 1.2;
   color: var(--cinza-escuro);
   text-decoration: none;
 }
 
 .descricao_projetos {
   font-size: 16px;
+  line-height: 1.5;
   color: var(--cinza);
+}
+
+.tecnologias {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.titulo_tecnologias {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--preto);
+}
+
+.icones_tecnologia {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.imagem_tecnologia {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
